@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vrutik Patel - Front End Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <header>
+        <div class="logo">
+            <a href="#">Vrutik.dev</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav class="nav-desktop">
+            <ul>
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#portfolio"><i class="fas fa-briefcase"></i> Projects</a></li>
+                <li><a href="#services"><i class="fas fa-cog"></i> Services</a></li>
+                <li><a href="#contact"></a><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="drawer-backdrop" aria-hidden="true"></div>
+    <aside class="drawer" aria-hidden="true">
+        <div class="drawer-header">
+            <span>Menu</span>
+            <button class="drawer-close" aria-label="Close menu"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="drawer-links">
+            <li><a href="#home" class="drawer-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#about" class="drawer-link"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="#portfolio" class="drawer-link"><i class="fas fa-briefcase"></i> Projects</a></li>
+            <li><a href="#services" class="drawer-link"><i class="fas fa-cog"></i> Services</a></li>
+            <li><a href="#contact" class="drawer-link"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </aside>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h3>Hey there! I'm</h3>
+                <h1>Vrutik Patel</h1>
+                <h2>Passionate</h2>
+                <h2 class="highlight">Software Developer</h2>
+                <p>Crafting seamless web and mobile applications with innovative solutions, collaborative spirit, and a
+                    passion for delivering delightful user experiences.</p>
+
+                <div class="categories">
+                    <span><i class="fas fa-code"></i> Web Development</span>
+                    <span><i class="fas fa-mobile-alt"></i> Mobile Apps</span>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="#portfolio" class="btn primary">Hire Me</a>
+                    <a href="Vrutik-CV-Main.pdf" class="btn secondary">My CV</a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="profile-3d">
+                    <span class="orbit" aria-hidden="true"></span>
+                    <div class="profile-img-container">
+                        <img src="../images/IMG_20250626_142500.jpg" alt="Vrutik Vasoya">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down"><i class="fas fa-chevron-down"></i></a>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>About <span class="highlight">Me</span></h2>
+            <p>A passionate React native developer who brings ideas to life through code, collaboration, and creative problem-solving
+            </p>
+        </div>
+
+        <div class="about-content">
+            <div class="journey">
+                <h3><i class="fas fa-route highlight-icon"></i> My Journey</h3>
+                <p>I'm a passionate Web/App Developer, with an unwavering excitement for bringing innovative ideas
+                    to life through code. My journey in technology is driven by curiosity and a deep love for creating
+                    seamless digital experiences.</p>
+                <p>What sets me apart is my collaborative nature and problem-solving mindset. I thrive in team
+                    environments where creativity meets technical excellence, and I'm always eager to learn new
+                    technologies and methodologies that can enhance the quality of my work.</p>
+                <p>My goal is to craft applications that not only meet technical requirements but also deliver
+                    delightful user experiences that make a real difference in people's lives.</p>
+            </div>
+
+            <div class="education">
+                <h3><i class="fas fa-graduation-cap highlight-icon"></i> Education</h3>
+
+                <div class="education-item">
+                    <div class="edu-icon"><i class="fas fa-university"></i></div>
+                    <div class="edu-details">
+                        <h4>Bachelor of Engineering - Computer Engineering</h4>
+                        <h5>SAL Institute of Technology & Engineering Research</h5>
+                        <p>2022 - Present</p>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="edu-icon"><i class="fas fa-school"></i></div>
+                    <div class="edu-details">
+                        <h4>HSC (Science)</h4>
+                        <h5>Sarthak School of Science</h5>
+                        <p>2022</p>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="edu-icon"><i class="fas fa-school"></i></div>
+                    <div class="edu-details">
+                        <h4>SSC</h4>
+                        <h5>Shree Ganesh Vidhyalay</h5>
+                        <p>2020</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-section">
+            <div class="languages">
+                <h3><i class="fas fa-language highlight-icon"></i> Languages</h3>
+                <div class="language-tags">
+                    <span class="tag">Gujarati</span>
+                    <span class="tag">Hindi</span>
+                    <span class="tag">English</span>
+                </div>
+            </div>
+
+            <div class="technical-skills">
+                <h3><i class="fas fa-laptop-code highlight-icon"></i> Technical Skills</h3>
+                <div class="skill-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Bootstrap</span>
+                    <span class="tag">React JS</span>
+                    <span class="tag">React Native</span>
+                    <span class="tag">Firebase</span>
+                    <span class="tag">Python</span>
+                </div>
+            </div>
+
+            <div class="soft-skills">
+                <h3><i class="fas fa-users highlight-icon"></i> Soft Skills</h3>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill">
+                        <i class="fas fa-clock"></i>
+                        <span>Time Management</span>
+                    </div>
+                    <div class="soft-skill">
+                        <i class="fas fa-users"></i>
+                        <span>Team Collaboration</span>
+                    </div>
+                    <div class="soft-skill">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <span>Problem Solving</span>
+                    </div>
+                    <div class="soft-skill">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>Adaptability</span>
+                    </div>
+                    <div class="soft-skill">
+                        <i class="fas fa-bolt"></i>
+                        <span>Quick Learning</span>
+                    </div>
+                    <div class="soft-skill">
+                        <i class="fas fa-comments"></i>
+                        <span>Communication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio section placeholder -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-title">
+            <h2>My <span class="highlight">Projects</span></h2>
+            <p>Showcasing some of my recent projects and work</p>
+        </div>
+        <div class="portfolio-grid">
+            <!-- Portfolio items will be added here -->
+            <div class="portfolio-item">
+                <img src="../images/Portfoliowebsite.jpeg" alt="Personal Portfolio">
+                <div class="portfolio-overlay">
+                    <h3>Personal Portfolio</h3>
+                    <p>Web Development</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="https://placehold.co/600x400/0a0f1e/00e5ff?text=Project+2" alt="Project 2">
+                <div class="portfolio-overlay">
+                    <h3>WeatherMap</h3>
+                    <p>Weather forecast App</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="https://placehold.co/600x400/0a0f1e/ff4d8d?text=Project+3" alt="Project 3">
+                <div class="portfolio-overlay">
+                    <h3>Project Title</h3>
+                    <p>Web Development</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services section placeholder -->
+    <section id="services" class="services">
+        <div class="section-title">
+            <h2>My <span class="highlight">Services</span></h2>
+            <p>Specialized in front-end development and mobile applications, delivering high-quality solutions that
+                exceed expectations</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="specialty-tag">Specialty</div>
+                <h3>Front End Web Development</h3>
+                <p>Creating responsive, modern, and user-friendly web applications using the latest technologies and
+                    best practices.</p>
+
+                <div class="service-features">
+                    <h4>What you get:</h4>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Responsive Web Design</li>
+                        <li><i class="fas fa-check"></i> Modern JavaScript (ES6+)</li>
+                        <li><i class="fas fa-check"></i> React.js Development</li>
+                        <li><i class="fas fa-check"></i> Performance Optimization</li>
+                        <li><i class="fas fa-check"></i> Cross-browser Compatibility</li>
+                        <li><i class="fas fa-check"></i> SEO Optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-tech">
+                    <h4>Technologies:</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="specialty-tag">Specialty</div>
+                <h3>React Native Development</h3>
+                <p>Building cross-platform mobile applications with native performance and seamless user experience.</p>
+                
+                <div class="service-features">
+                    <h4>What you get:</h4>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Cross-platform Apps</li>
+                        <li><i class="fas fa-check"></i> Native Performance</li>
+                        <li><i class="fas fa-check"></i> Real-time Features</li>
+                        <li><i class="fas fa-check"></i> Firebase Integration</li>
+                        <li><i class="fas fa-check"></i> Push Notifications</li>
+                        <li><i class="fas fa-check"></i> App Store Deployment</li>
+                    </ul>
+                </div>
+                
+                <div class="service-tech">
+                    <h4>Technologies:</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">AsyncStorage</span>
+                        <span class="tech-tag">Push Notifications</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section placeholder -->
+    <section id="Contact" class="contact">
+        <div class="section-title">
+            <h2>Contact <span class="highlight">Me</span></h2>
+            <p>Get in touch for collaborations or inquiries</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>vasoyavrutik84@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+91 8141677966</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Nikol,Ahmedabad,Gujarat,India</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Vrutik Patel. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
